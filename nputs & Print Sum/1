@@ -1,0 +1,19 @@
+# a=input("enter your name")
+# print(a)
+# a=int(input("enter 1st number"))
+# b=int(input("enter 2st number"))
+# c=a+b
+# print(f"sum is :",c)
+
+# a=float(input("enter length of rectangle  :"))
+# b=float(input("enter the bredth of rectangle :"))
+# c=a*b
+# print("area of rectangle :",c)
+
+# lag=input("What is your favorite language?")
+# year=input("How many years of experience do you have?")
+
+# print(f"favorite language {lag} my experience {year} ")
+
+# Age Calculator
+DOB=int(input("enter DOB"))
